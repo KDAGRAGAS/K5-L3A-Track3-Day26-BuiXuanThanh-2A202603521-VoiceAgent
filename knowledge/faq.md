@@ -9,7 +9,7 @@ Nguồn chính (đọc ngày 12/12/2026):
 Mọi mục đều nói về hộ chiếu phổ thông, nên phần trả lời chỉ ghi "hộ chiếu" để từ chung này không lệch
 kết quả tìm kiếm. Mỗi mục "## ..." là một câu hỏi; phần bên dưới là câu trả lời agent được phép dùng.
 
-## Ai được cấp hộ chiếu?
+## Ai, đối tượng nào được cấp hộ chiếu?
 Hộ chiếu, còn gọi là passport, dùng để công dân đi nước ngoài. Mọi công dân Việt Nam đều có thể đề nghị cấp hộ chiếu, trừ người thuộc các trường hợp chưa được cấp giấy tờ xuất nhập cảnh theo Điều 21 Luật Xuất cảnh, nhập cảnh. Người từ đủ 14 tuổi trở lên được chọn hộ chiếu gắn chip điện tử hoặc không gắn chip. Người chưa đủ 14 tuổi chỉ được cấp hộ chiếu không gắn chip.
 
 ## Nên chọn hộ chiếu gắn chip điện tử hay loại thường không gắn chip?
@@ -24,13 +24,13 @@ Bạn nộp hồ sơ trên Cổng dịch vụ công quốc gia. Giấy tờ nộ
 ## Hồ sơ xin cấp hộ chiếu cần chuẩn bị giấy tờ gì?
 Hồ sơ gồm một bộ: tờ khai đề nghị cấp hộ chiếu, mẫu TK01 cho người từ 14 tuổi trở lên hoặc mẫu TK01a cho người dưới 14 tuổi, và ảnh chân dung chụp không quá 6 tháng. Khi nộp trực tiếp, bạn xuất trình căn cước công dân, thẻ căn cước, căn cước điện tử hoặc hộ chiếu còn giá trị. Giấy tờ đã có trong cơ sở dữ liệu thì không phải nộp lại.
 
-## Tờ khai mẫu TK01 và TK01a dùng cho đối tượng nào?
+## Tờ khai mẫu TK01 và TK01a khác nhau thế nào?
 Mẫu TK01 là tờ khai đề nghị cấp hộ chiếu cho người từ đủ 14 tuổi trở lên. Mẫu TK01a dùng cho người chưa đủ 14 tuổi. Hai mẫu này ban hành kèm Thông tư 69 năm 2026 của Bộ Công an, sửa đổi Thông tư 31 năm 2023.
 
 ## Ảnh chụp làm hộ chiếu cần yêu cầu gì?
 Ảnh cỡ 4 nhân 6 centimet, chụp không quá 6 tháng, phông nền trắng. Mặt nhìn thẳng, đầu để trần, rõ mặt, rõ hai tai, không đeo kính, trang phục lịch sự.
 
-## Làm hộ chiếu mất bao lâu, mấy ngày thì lấy được?
+## Thời gian làm hộ chiếu mất bao lâu, mấy ngày thì lấy được?
 Không quá 8 ngày làm việc, tính từ ngày Phòng Quản lý xuất nhập cảnh nhận đủ hồ sơ hợp lệ và bạn đã nộp lệ phí thành công. Thời hạn này áp dụng cho cả nộp trực tiếp và nộp trực tuyến.
 
 ## Lệ phí làm hộ chiếu bao nhiêu tiền?
@@ -61,7 +61,7 @@ Bạn làm thủ tục cấp hộ chiếu mới như bình thường và nộp k
 Trong vòng 48 giờ kể từ khi phát hiện bị mất hoặc đánh rơi hộ chiếu, bạn phải trình báo với Phòng Quản lý xuất nhập cảnh nơi thuận lợi, Công an nơi gần nhất, đơn vị kiểm soát xuất nhập cảnh tại cửa khẩu, hoặc cơ quan đại diện Việt Nam nếu đang ở nước ngoài. Nếu có lý do bất khả kháng thì có thể trình báo muộn hơn nhưng phải giải thích rõ lý do.
 
 ## Làm lại hộ chiếu bị mất hoặc bị hỏng thế nào?
-Bạn nộp hồ sơ cấp hộ chiếu như bình thường. Nếu hộ chiếu bị mất khi còn giá trị, hồ sơ phải kèm đơn trình báo mất hộ chiếu hoặc thông báo đã tiếp nhận đơn trình báo của cơ quan có thẩm quyền. Lệ phí cấp lại do hỏng hoặc mất cao hơn cấp mới.
+Bạn nộp hồ sơ cấp hộ chiếu như bình thường; lệ phí cấp lại do hỏng hoặc mất cao hơn cấp mới. Riêng trường hợp hộ chiếu bị mất khi còn giá trị, hồ sơ phải kèm đơn trình báo mất hộ chiếu hoặc thông báo đã tiếp nhận đơn trình báo của cơ quan có thẩm quyền.
 
 ## Hồ sơ bị thiếu hoặc không hợp lệ thì xử lý ra sao?
 Nếu hồ sơ bị thiếu giấy tờ hoặc chưa đầy đủ, cán bộ hoặc hệ thống sẽ hướng dẫn bổ sung qua tin nhắn hoặc email; thời hạn 8 ngày chỉ bắt đầu tính khi hồ sơ đã đủ. Nếu người đề nghị không đủ điều kiện cấp hộ chiếu, cơ quan sẽ từ chối tiếp nhận và trả lời rõ lý do bằng văn bản hoặc trên Cổng dịch vụ công.

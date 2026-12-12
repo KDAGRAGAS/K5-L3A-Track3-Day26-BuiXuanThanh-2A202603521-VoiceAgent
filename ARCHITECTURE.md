@@ -42,8 +42,11 @@ lái xe, thủ tục ở cơ quan đại diện tại nước ngoài.
 
 - **System prompt** ([`prompts.py`](src/voice_agent/prompts.py)) bắt buộc: trả lời bằng tiếng Việt,
   không markdown hay emoji, tối đa 3 câu; với mọi câu hỏi kiến thức phải gọi `search_knowledge`
-  trước và chỉ dùng thông tin tool trả về; không nói câu đệm kiểu "đợi mình tìm"; câu mơ hồ vẫn
-  gọi tool trước, chỉ hỏi lại khi `found=false`.
+  trước (kể cả khi chủ đề đã được nhắc trong hội thoại) và chỉ dùng thông tin tool trả về; nếu
+  kết quả không nêu đúng điều được hỏi thì coi như `found=false`, không suy đoán và không áp điều
+  kiện của trường hợp này sang trường hợp khác; không nói câu đệm kiểu "đợi mình tìm"; câu mơ hồ
+  vẫn gọi tool trước, chỉ hỏi lại khi `found=false`. Hai quy tắc cuối được thêm sau khi đánh giá
+  CP5 phát hiện bot bịa thời hạn và bỏ qua tool (`docs/EVALUATION.md` mục 4).
 - **Tool** ([`tools.py`](src/voice_agent/tools.py)) luôn trả về `found`. Khi không có mục nào đạt
   `KB_MIN_SCORE`, kết quả là `found=false` và danh sách rỗng, nên LLM không có dữ liệu để bịa;
   prompt yêu cầu nói câu từ chối cố định rồi gợi ý chủ đề khác.
