@@ -98,5 +98,31 @@ Latency đo từ `User stopped speaking` đến `Bot started speaking` trong log
    KB để tách riêng trường hợp bị mất; prompt yêu cầu gọi tool cho mọi câu hỏi kiến thức kể cả khi
    chủ đề đã được nhắc, và không áp điều kiện của trường hợp này sang trường hợp khác.
 
-Các sửa đổi ở mục 2 và 3 đã kiểm tra offline bằng `voice-agent ask` và `voice-agent eval`. Kết quả
-bảng ở mục 2 là của phiên trước khi sửa.
+Các sửa đổi ở mục 2 và 3 đã kiểm tra offline bằng `voice-agent ask` và `voice-agent eval`, rồi
+kiểm tra lại bằng giọng nói ở mục 5. Bảng ở mục 2 là của phiên trước khi sửa.
+
+## 5. Kiểm tra lại sau khi sửa
+
+Phiên `6228d7df`, cùng cấu hình, hỏi lại 9 câu trong phạm vi từng sai hoặc không được trả lời
+(log: `logs/server-cp5-retest.log`).
+
+| # (mục 2) | STT nghe được | Tool (truy vấn, điểm) | Bot trả lời (tóm tắt) | Trước → sau |
+| --- | --- | --- | --- | --- |
+| 1 | đúng | "đối tượng được cấp hộ chiếu phổ thông", 0.59 | Mọi công dân trừ trường hợp chưa được cấp; chip từ 14 tuổi | Một phần → Đúng |
+| 2 | "Nên chọn **password có ít hai** loại thường." | "loại hộ chiếu phổ thông", 0.27 | Từ 14 tuổi nên chọn có chip "vì bảo mật cao hơn"; dưới 14 chỉ loại thường | Một phần → Đúng, kèm 1 ý ngoài tài liệu ("bảo mật cao hơn") |
+| 8 | đúng (bị mất chữ "Nộp" lần đầu) | "thời gian làm hộ chiếu phổ thông", 0.56 | Không quá 8 ngày làm việc kể từ khi đủ hồ sơ và nộp phí | **Sai (bịa) → Đúng** |
+| 11 | "Thứ bảy **của Nhật** hồ sơ hộ chiếu không?" | "làm việc thứ bảy cấp hộ chiếu", 0.45 | Sáng thứ Bảy ở nơi có tổ chức làm việc; trả từ thứ Hai đến thứ Sáu | Sai → Đúng |
+| 13 | đúng | "làm hộ chiếu cho trẻ dưới 14 tuổi", 0.85 | TK01a, cha mẹ ký thay, giấy khai sinh, không gắn chip | Thiếu ý → Đúng đủ ý |
+| 15 | "**Paspoort** dùng được mấy năm?" | "thời hạn hộ chiếu phổ thông", 0.37 | 10 năm từ 14 tuổi, 5 năm dưới 14 tuổi, không gia hạn | Không trả lời → Đúng |
+| 16 | đúng | "hộ chiếu hết hạn làm thế nào", 0.73 | Cấp mới, nộp kèm hộ chiếu gần nhất nếu còn giá trị | Không trả lời → Đúng |
+| 18 | "…bị rách, **thư** hỏng…" | "hộ chiếu bị rách hỏng cấp lại", 0.48 | Hỏng thì cấp lại như bình thường, phí cao hơn; chỉ khi mất mới cần đơn trình báo | **Sai → Đúng** |
+| 20 | "Luật nào quy định về **cấp độ chí**?" | "luật quy định về cấp hộ chiếu", 0.40 | Luật Xuất cảnh, nhập cảnh số 49/2019, sửa đổi 2023 và 2025 | Không trả lời → Đúng |
+
+Kết quả: 9/9 câu đúng tài liệu, cả 10 lượt có câu hỏi đều gọi tool. Không còn câu bịa con số;
+còn một ý ngoài tài liệu ở câu 2 (lý do nên chọn chip). STT vẫn nghe sai 5/9 câu nhưng không còn
+ra chữ nước ngoài (phòng yên tĩnh hơn lượt trước), và LLM viết lại truy vấn đúng ý. Latency trung
+bình 3.31 s trên 10 lượt (lượt có gọi tool 3.10–4.27 s).
+
+Nếu tính lại 20 câu trong phạm vi với kết quả sau khi sửa: không câu nào sai so với tài liệu;
+2 câu còn thiếu ý (câu 9 bỏ mức lệ phí theo Thông tư 64/2025, câu 19 thiếu ý thời hạn) và 1 câu
+kèm ý ngoài tài liệu (câu 2). Con số này ghép từ hai phiên, chưa phải một lượt hỏi liền 20 câu.
