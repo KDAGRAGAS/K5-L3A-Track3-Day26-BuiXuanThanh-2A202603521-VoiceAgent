@@ -51,6 +51,12 @@ def test_service_factory(base_env, overrides, stt_cls, llm_cls, tts_cls):
     assert build_vad(cfg) is not None
 
 
+def test_stt_prompt_reaches_openai_stt(base_env):
+    cfg = load_config({**base_env, "STT_PROMPT": "hộ chiếu, căn cước, lệ phí"})
+    assert build_stt(cfg)._settings.prompt == "hộ chiếu, căn cước, lệ phí"
+    assert not build_stt(load_config(base_env))._settings.prompt
+
+
 def test_openai_compatible_base_url(base_env):
     cfg = load_config({**base_env, "LLM_BASE_URL": "http://localhost:11434/v1"})
     llm = build_llm(cfg, "x")
