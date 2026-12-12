@@ -1,10 +1,10 @@
 [
-  {"question": "những ai thì được cấp passport", "expect": "Ai được cấp hộ chiếu phổ thông?"},
+  {"question": "những ai thì được cấp passport", "expect": "Ai được cấp hộ chiếu?"},
   {"question": "nên chọn passport có chip hay loại thường", "expect": "Nên chọn hộ chiếu gắn chip điện tử hay loại thường không gắn chip?"},
   {"question": "muốn làm hộ chiếu thì phải đến chỗ nào nộp", "expect": "Nộp hồ sơ làm hộ chiếu ở đâu, phải đến chỗ nào?"},
   {"question": "dang ky ho chieu qua mang duoc khong", "expect": "Đăng ký làm hộ chiếu online qua mạng trên Cổng dịch vụ công thế nào?"},
   {"question": "chuẩn bị giấy tờ gì để xin cấp hộ chiếu", "expect": "Hồ sơ xin cấp hộ chiếu cần chuẩn bị giấy tờ gì?"},
-  {"question": "mẫu tờ khai TK01a là cho ai", "expect": "Tờ khai TK01 và TK01a dùng cho ai?"},
+  {"question": "mẫu tờ khai TK01a là cho ai", "expect": "Tờ khai mẫu TK01 và TK01a dùng cho đối tượng nào?"},
   {"question": "chụp hình passport có được đeo kính không", "expect": "Ảnh chụp làm hộ chiếu cần yêu cầu gì?"},
   {"question": "nộp xong bao nhiêu ngày thì lấy được hộ chiếu", "expect": "Làm hộ chiếu mất bao lâu, mấy ngày thì lấy được?"},
   {"question": "phi lam ho chieu het bao nhieu", "expect": "Lệ phí làm hộ chiếu bao nhiêu tiền?"},

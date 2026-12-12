@@ -6,10 +6,11 @@ Nguồn chính (đọc ngày 12/12/2026):
   https://xaydungchinhsach.chinhphu.vn/thu-tuc-cap-ho-chieu-pho-thong-o-trong-nuoc-tai-cong-an-cap-tinh-119260714162349301.htm
 - Luật Xuất cảnh, nhập cảnh của công dân Việt Nam số 49/2019/QH14 (sửa đổi bởi Luật 23/2023/QH15 và
   Luật 118/2025/QH15): Điều 7 (thời hạn hộ chiếu), khoản 2 Điều 28 (trình báo mất hộ chiếu).
-Mỗi mục "## ..." là một câu hỏi; phần bên dưới là câu trả lời agent được phép dùng.
+Mọi mục đều nói về hộ chiếu phổ thông, nên phần trả lời chỉ ghi "hộ chiếu" để từ chung này không lệch
+kết quả tìm kiếm. Mỗi mục "## ..." là một câu hỏi; phần bên dưới là câu trả lời agent được phép dùng.
 
-## Ai được cấp hộ chiếu phổ thông?
-Hộ chiếu phổ thông, còn gọi là passport, là giấy tờ để công dân đi nước ngoài. Mọi công dân Việt Nam đều có thể đề nghị cấp hộ chiếu phổ thông, trừ người thuộc các trường hợp chưa được cấp giấy tờ xuất nhập cảnh theo Điều 21 Luật Xuất cảnh, nhập cảnh. Người từ đủ 14 tuổi trở lên được chọn hộ chiếu gắn chip điện tử hoặc không gắn chip. Người chưa đủ 14 tuổi chỉ được cấp hộ chiếu không gắn chip.
+## Ai được cấp hộ chiếu?
+Hộ chiếu, còn gọi là passport, dùng để công dân đi nước ngoài. Mọi công dân Việt Nam đều có thể đề nghị cấp hộ chiếu, trừ người thuộc các trường hợp chưa được cấp giấy tờ xuất nhập cảnh theo Điều 21 Luật Xuất cảnh, nhập cảnh. Người từ đủ 14 tuổi trở lên được chọn hộ chiếu gắn chip điện tử hoặc không gắn chip. Người chưa đủ 14 tuổi chỉ được cấp hộ chiếu không gắn chip.
 
 ## Nên chọn hộ chiếu gắn chip điện tử hay loại thường không gắn chip?
 Hộ chiếu gắn chip chỉ cấp cho người từ đủ 14 tuổi trở lên; người chưa đủ 14 tuổi chỉ được cấp loại không gắn chip. Khi đề nghị cấp hộ chiếu gắn chip lần đầu, cán bộ sẽ chụp ảnh và thu vân tay của người đề nghị tại nơi nộp hồ sơ.
@@ -23,7 +24,7 @@ Bạn nộp hồ sơ trên Cổng dịch vụ công quốc gia. Giấy tờ nộ
 ## Hồ sơ xin cấp hộ chiếu cần chuẩn bị giấy tờ gì?
 Hồ sơ gồm một bộ: tờ khai đề nghị cấp hộ chiếu, mẫu TK01 cho người từ 14 tuổi trở lên hoặc mẫu TK01a cho người dưới 14 tuổi, và ảnh chân dung chụp không quá 6 tháng. Khi nộp trực tiếp, bạn xuất trình căn cước công dân, thẻ căn cước, căn cước điện tử hoặc hộ chiếu còn giá trị. Giấy tờ đã có trong cơ sở dữ liệu thì không phải nộp lại.
 
-## Tờ khai TK01 và TK01a dùng cho ai?
+## Tờ khai mẫu TK01 và TK01a dùng cho đối tượng nào?
 Mẫu TK01 là tờ khai đề nghị cấp hộ chiếu cho người từ đủ 14 tuổi trở lên. Mẫu TK01a dùng cho người chưa đủ 14 tuổi. Hai mẫu này ban hành kèm Thông tư 69 năm 2026 của Bộ Công an, sửa đổi Thông tư 31 năm 2023.
 
 ## Ảnh chụp làm hộ chiếu cần yêu cầu gì?
@@ -51,10 +52,10 @@ Dùng tờ khai mẫu TK01a, do cha mẹ hoặc người đại diện theo phá
 Người mất năng lực hành vi dân sự, ví dụ do bệnh tâm thần, hoặc có khó khăn trong nhận thức thì người đại diện theo pháp luật khai và ký tờ khai thay. Hồ sơ kèm bản sao giấy tờ chứng minh người đại diện hợp pháp; nếu không có bản sao thì nộp bản chụp và xuất trình bản chính.
 
 ## Hộ chiếu passport có thời hạn dùng được mấy năm, có gia hạn không?
-Theo Điều 7 Luật Xuất cảnh, nhập cảnh, hộ chiếu phổ thông cấp cho người từ đủ 14 tuổi trở lên có thời hạn 10 năm; cấp cho người chưa đủ 14 tuổi có thời hạn 5 năm. Hộ chiếu phổ thông không được gia hạn, hết hạn thì phải làm thủ tục cấp mới.
+Theo Điều 7 Luật Xuất cảnh, nhập cảnh, hộ chiếu cấp cho người từ đủ 14 tuổi trở lên có thời hạn 10 năm; cấp cho người chưa đủ 14 tuổi có thời hạn 5 năm. Hộ chiếu không được gia hạn, hết hạn thì phải làm thủ tục cấp mới.
 
 ## Đổi hộ chiếu cũ sắp hết hạn cần nộp gì?
-Bạn làm thủ tục cấp hộ chiếu mới như bình thường và nộp kèm hộ chiếu phổ thông được cấp gần nhất nếu hộ chiếu đó vẫn còn giá trị.
+Bạn làm thủ tục cấp hộ chiếu mới như bình thường và nộp kèm hộ chiếu được cấp gần nhất nếu hộ chiếu đó vẫn còn giá trị.
 
 ## Bị mất hộ chiếu, đánh rơi passport phải trình báo ở đâu?
 Trong vòng 48 giờ kể từ khi phát hiện bị mất hoặc đánh rơi hộ chiếu, bạn phải trình báo với Phòng Quản lý xuất nhập cảnh nơi thuận lợi, Công an nơi gần nhất, đơn vị kiểm soát xuất nhập cảnh tại cửa khẩu, hoặc cơ quan đại diện Việt Nam nếu đang ở nước ngoài. Nếu có lý do bất khả kháng thì có thể trình báo muộn hơn nhưng phải giải thích rõ lý do.
